@@ -60,3 +60,10 @@ Requirements
 Python 3.10+
 anthropic (live mode only)
 pytest (tests)
+
+
+## Browser demo (post-submission upgrade)
+
+[Website source](https://github.com/SANTANATILAK/workspace-ops-agent/blob/main/docs/index.html) · [GitHub Pages demo (requires activation)](https://santanatilak.github.io/workspace-ops-agent/)
+
+Open `docs/index.html` locally, or enable GitHub Pages in Settings → Pages → Deploy from a branch → main → /docs. The browser sandbox uses a deterministic planner and simulated outputs, not the Python LLM backend or real Google APIs. It adds persistent browser-local approvals, audit export, strict sample CSV validation and explicit approval/rejection. Storage is not tamper-proof or shared across users; use synthetic data only. This is a post-submission addition, not part of the original assessment snapshot. Production use still requires authenticated server-side authorization, durable transactional storage, real API integrations and integration testing.
